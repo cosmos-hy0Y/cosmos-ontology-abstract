@@ -1,0 +1,3 @@
+[submodule "hyeoung-yun"]
+	path = hyeoung-yun
+	url = https://github.com/cosmos-hy0Y/cosmos-ontology.git
